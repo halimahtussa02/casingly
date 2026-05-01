@@ -1,0 +1,632 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Poppins";
+}
+/* navbar */
+.navbar {
+    padding: 0.75rem 0;
+    background-color: white;
+    z-index: 1030;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333333;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #FC6592;
+}
+
+.nav-link.active {
+    color: #FC6592;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Style menu saat tampil di HP (mode collapse) */
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        padding: 0.5rem 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        margin-top: 0.5rem;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 15px;
+        padding: 0.6rem 1rem;
+    }
+}
+
+/* ── Hero ── */
+.hero {
+   .hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 0; 
+    overflow: hidden;
+}
+}
+
+.text-pink {
+    line-height: 1.4;
+    font-size: 40px;
+    color: #ff5c8a;
+}
+
+.btn-outline-pink {
+    border: 2px solid #ff5c8a;
+    color: #ff5c8a;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline-pink:hover {
+    background-color: #ff5c8a;
+    color: white;
+}
+
+.hero .row {
+    min-height: 80vh;
+}
+
+.image-banner {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 0;
+    margin: 0;
+}
+
+.image-banner img {
+    max-height: 82vh;
+    width: auto;
+    display: block;
+    margin-bottom: -4px; /* nempel ke marquee */
+}
+
+
+/* Tablet (≤991px) */
+@media (max-width: 991.98px) {
+    .hero {
+        min-height: auto;
+        padding-top: 3rem;
+        padding-bottom: 1rem;
+    }
+
+    .hero-text {
+        order: 2; /* Text di bawah gambar */
+        padding-bottom: 2rem;
+    }
+
+    .image-banner {
+        order: 1; /* Gambar di atas */
+    }
+
+    .image-banner img {
+        max-height: 45vh;
+    }
+}
+
+/* HP (≤575px) */
+@media (max-width: 575.98px) {
+    .text-pink {
+        font-size: 28px;
+    }
+
+    .image-banner img {
+        max-height: 35vh;
+    }
+}
+
+/* ── Marquee / Running Text ── */
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #FDC7DE;
+    padding: 10px 0;
+}
+
+.marquee-track {
+    display: inline-flex;
+    gap: 50px;
+    animation: jalan 20s linear infinite; 
+}
+
+.marquee span {
+    font-weight: 600;
+    color: #D60B5D;
+    font-size: 14px;
+}
+
+@keyframes jalan {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* HP: perkecil gap dan font marquee */
+@media (max-width: 575.98px) {
+    .marquee-track {
+        gap: 30px;
+    }
+
+    .marquee span {
+        font-size: 13px;
+    }
+}
+
+
+/* about */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-title {
+    font-weight: 600;
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #ff5c8a;
+}
+
+.about-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333333;
+    text-align: justify;
+}
+
+.about-img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-img {
+        max-width: 70%;
+    }
+}
+
+/* HP */
+@media (max-width: 575.98px) {
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-title {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .about-text {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .about-img {
+        max-width: 90%;
+        border-radius: 16px;
+    }
+}
+
+/* katalog */
+.catalog-section {
+    padding: 20px 0;
+}
+
+.title-catalog {
+    color: #FC6DA2;
+    font-weight: 700;
+    font-size: 38px;
+}
+
+.text-catalog {
+    color: #333333;
+}
+
+.link-text {
+    text-decoration: underline;
+    color: #FC6592;
+    font-weight: 600;
+}
+
+.card-catalog {
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 15rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card-catalog:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-catalog img {
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+    .title-catalog {
+        font-size: 30px;
+    }
+
+    .card-catalog img {
+        height: 16rem;
+    }
+}
+
+/* HP */
+@media (max-width: 575.98px) {
+    .title-catalog {
+        font-size: 26px;
+    }
+
+    .text-catalog {
+        font-size: 14px;
+    }
+
+    .card-catalog {
+        max-width: 100%;
+        border-radius: 14px;
+    }
+
+    .card-catalog img {
+        height: 12rem;
+    }
+}
+
+/* how to customize */
+.htc-section {
+    background: #FDC7DE;
+    border-radius: 25px;
+    padding: 40px 30px;
+    margin-top: 10rem;
+    position: relative;
+}
+
+.title-img {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    padding: 0 1rem;
+}
+
+.title-img img {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+
+.title-spacer {
+    margin-top: 50px;
+}
+
+.step-box {
+    margin-bottom: 25px;
+    padding-right: 1rem;
+}
+
+.step-label {
+    display: inline-block;
+    padding: 5px 20px;
+    border: 2px solid #A40C57;
+    border-radius: 20px;
+    color: #A40C57;
+    font-weight: 600;
+    margin-bottom: 10px;
+    background: #FDC7DE;
+}
+
+.step-text {
+    color: #A40C57;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Desktop: 2 kolom, urut kiri-kanan zigzag */
+.steps-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 0 1rem;
+    /* Atur urutan: 1 kiri, 2 kanan, 3 kiri, 4 kanan, dst */
+    grid-auto-flow: column;
+}
+
+/* HP: 1 kolom, urut 1-6 */
+@media (max-width: 767.98px) {
+    .steps-wrapper {
+        grid-template-columns: 1fr;
+        grid-auto-flow: row;
+    }
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #A40C57;
+    font-weight: 500;
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+    .htc-section {
+        margin-top: 8rem;
+        padding: 30px 20px;
+    }
+
+    .title-img img {
+        max-width: 320px;
+    }
+
+    .title-spacer {
+        margin-top: 40px;
+    }
+}
+
+/* HP */
+@media (max-width: 575.98px) {
+    .htc-section {
+        margin-top: 6rem;
+        margin-left: 0.75rem !important;
+        margin-right: 0.75rem !important;
+        border-radius: 18px;
+        padding: 20px 16px;
+    }
+
+    .title-img {
+        top: -45px;
+    }
+
+    .title-img img {
+        max-width: 85%;
+        border-radius: 14px;
+    }
+
+    .title-spacer {
+        margin-top: 30px;
+    }
+
+    .step-box {
+        margin-bottom: 18px;
+        padding-right: 0;
+    }
+
+    .step-label {
+        font-size: 13px;
+        padding: 4px 14px;
+    }
+
+    .step-text {
+        font-size: 13px;
+    }
+
+    .footer-text {
+        font-size: 13px;
+    }
+}
+
+/* FAQ */
+
+.faq-section {
+  margin-top: 8rem;
+}
+.faq-image {
+  max-width: 300px;
+  width: 100%;
+}
+
+.faq-title {
+  color: #FC6DA2;
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.faq-text { 
+  color: #333333;
+  font-size: 16px;
+}
+
+/* ACCORDION */
+.accordion {
+  margin-top: 20px;
+}
+
+/* ITEM */
+.accordion-item {
+  background: #F9FEEC;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  border: none;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.accordion-item:hover {
+  transform: translateY(-2px);
+}
+
+/* BUTTON */
+.accordion-button {
+  background: #F9FEEC !important;
+  color: #FC6598;
+  font-weight: 500;
+  padding: 18px 20px;
+  box-shadow: none;
+  border: none;
+}
+
+/* HOVER */
+.accordion-button:hover {
+  background: #f2f7e3 !important;
+}
+
+/* ACTIVE */
+.accordion-button:not(.collapsed) {
+  background: #eef5dc !important;
+  color: #FC6598;
+  box-shadow: none;
+}
+
+/* FOCUS */
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+/* BODY */
+.accordion-body {
+  background: #ffffff;
+  color: #555;
+  padding: 15px 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ICON DEFAULT */
+.accordion-button::after {
+  filter: invert(58%) sepia(72%) saturate(500%) hue-rotate(300deg);
+}
+
+
+/* contact us */
+.contact-section {
+  padding: 60px 0;
+}
+
+.contact-title {
+  color: #FC6598;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* WRAPPER ICON */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* BULATNYA */
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: #FFB7CB;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+
+/* HOVER EFFECT */
+.icon-circle:hover {
+  transform: translateY(-5px);
+  background: #ff5c93;
+}
+
+/* EMAIL */
+.contact-email {
+  margin-top: 15px;
+  color: #ff5c93;
+  font-size: 14px;
+}
+
+
+/* footer */
+.footer {
+  background: #FDC7DE;
+  padding: 60px 0 20px;
+  color: #A40C57;
+}
+
+/* BRAND */
+.brand-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.footer-brand h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.brand-desc {
+  font-size: 14px;
+  color: #7a1b3a;
+}
+
+/* TITLE */
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* LIST */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 8px;
+}
+
+.footer-list a {
+  text-decoration: none;
+  color: #7a1b3a;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.footer-list a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.3);
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 13px;
+}
